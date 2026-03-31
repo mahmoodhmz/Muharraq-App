@@ -40,9 +40,9 @@ export const products: Product[] = [
   { id: 17, category: 'accessories', name: 'Keychain', nameAr: 'حلقة مفاتيح', price: 2.00, bgColor: '#1A1A1A' },
   { id: 18, category: 'accessories', name: 'Coffee Mug', nameAr: 'ماج قهوة', price: 4.00, bgColor: '#CC0000' },
   { id: 19, category: 'accessories', name: 'Water Bottle', nameAr: 'زجاجة ماء', price: 5.00, bgColor: '#333333' },
-  { id: 20, category: 'accessories', name: 'Club Badge Pin', nameAr: 'دبوس شعار النادي', price: 1.500, bgColor: '#FFD700' },
-  { id: 21, category: 'accessories', name: 'Notebook', nameAr: 'دفتر ملاحظات', price: 3.00, bgColor: '#990000' },
-  { id: 22, category: 'accessories', name: 'Tote Bag', nameAr: 'حقيبة توت', price: 4.500, bgColor: '#1A1A1A' },
+  { id: 20, category: 'accessories', name: 'Club Badge Pin', nameAr: 'دبوس شعار النادي', price: 1.5, bgColor: '#FFD700' },
+  { id: 21, category: 'accessories', name: 'Notebook', nameAr: 'دفتر ملاحظات', price: 3.0, bgColor: '#990000' },
+  { id: 22, category: 'accessories', name: 'Tote Bag', nameAr: 'حقيبة توت', price: 4.5, bgColor: '#1A1A1A' },
   // Limited Edition
   { id: 23, category: 'limited', name: 'Anniversary Jersey 2024', nameAr: 'قميص الذكرى السنوية 2024', price: 35.00, sizes: ['S', 'M', 'L', 'XL'], isFeatured: true, isNew: true, bgColor: '#FFD700', description: 'Special 83rd anniversary edition', descriptionAr: 'إصدار خاص للذكرى الثالثة والثمانين' },
   { id: 24, category: 'limited', name: 'Champions Edition Jersey', nameAr: 'قميص إصدار البطل', price: 30.00, originalPrice: 45.00, sizes: ['S', 'M', 'L'], isOnSale: true, bgColor: '#CC0000' },
