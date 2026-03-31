@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-club-red: #CC0000;
+  --color-club-darkred: #990000;
+  --color-club-black: #1A1A1A;
+  --color-club-white: #FFFFFF;
+  --color-club-gray: #F5F5F5;
+  --color-background: #ffffff;
+  --color-foreground: #1A1A1A;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1A1A1A;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+}
+
+html[dir="rtl"] body {
+  font-family: 'Noto Sans Arabic', 'Cairo', Arial, sans-serif;
+}
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  animation: ticker 20s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
